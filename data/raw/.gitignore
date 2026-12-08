@@ -1,0 +1,13 @@
+#history files
+.Rhistory
+.RData
+.Rproj.user
+.Ruserdata
+
+#macos hidden file
+.DS_Store
+
+#Large FASTQ feils
+data/raw/fastq/SRP255885
+*.fastq
+*.fastq.gz
